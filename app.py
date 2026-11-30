@@ -16,6 +16,7 @@ from nltk.stem.porter import PorterStemmer
 app = Flask(__name__)
 
 MODEL_PATH = 'trained_model.sav'
+
 VECTORIZER_PATH = 'vectorizer.sav'
 
 model = None
